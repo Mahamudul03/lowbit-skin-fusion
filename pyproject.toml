@@ -1,0 +1,74 @@
+[build-system]
+requires = ["setuptools>=69", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lowbit-skin-fusion"
+version = "0.2.0"
+description = "Reproducible research and engineering framework for reliability-focused precision stress testing of image-age fusion bottlenecks."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+  { name = "Mahamudul Hasan" },
+  { name = "Md. Bipul Hossen" },
+]
+keywords = [
+  "quantization",
+  "multimodal-learning",
+  "medical-imaging",
+  "pytorch",
+  "patient-level-split",
+]
+classifiers = [
+  "Development Status :: 3 - Alpha",
+  "Intended Audience :: Science/Research",
+  "License :: OSI Approved :: MIT License",
+  "Programming Language :: Python :: 3",
+  "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+dependencies = [
+  "numpy>=1.26",
+  "pandas>=2.1",
+  "Pillow>=10.0",
+  "PyYAML>=6.0",
+  "scikit-learn>=1.4",
+  "torch>=2.2",
+  "torchvision>=0.17",
+]
+
+[project.optional-dependencies]
+dev = [
+  "mypy>=1.10",
+  "nbformat>=5.10",
+  "pytest>=8.0",
+  "ruff>=0.5",
+  "types-PyYAML>=6.0",
+]
+
+[project.urls]
+Repository = "https://github.com/REPLACE_ME/lowbit-skin-fusion"
+Issues = "https://github.com/REPLACE_ME/lowbit-skin-fusion/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+addopts = "-q"
+testpaths = ["tests"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py310"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM"]
+ignore = ["E501"]
+
+[tool.mypy]
+python_version = "3.10"
+warn_unused_configs = true
+warn_redundant_casts = true
+warn_unused_ignores = true
+no_implicit_optional = true
+check_untyped_defs = true

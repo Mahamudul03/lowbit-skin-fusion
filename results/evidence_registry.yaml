@@ -1,0 +1,15 @@
+schema_version: 1
+primary_metric: macro_f1
+historical_results_are_cross_precision_comparable: false
+invalid_results:
+  - id: full_cohort_turboq_comparison
+    source: "3-Bit TurboQ Link Quantization.ipynb#cell-12"
+    reason: "Uses df_clean.copy() as df_test."
+  - id: unified_external_evaluator
+    source: "Comparative Benchmark & Trade-off Analysis.ipynb#cell-0"
+    reason: "Evaluator script and split lineage were not supplied."
+claim_boundaries:
+  full_network_low_bit: false
+  packed_low_bit_storage: false
+  clinical_validation: false
+  turboq_superiority: untested

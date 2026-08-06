@@ -1,0 +1,42 @@
+name: Research result proposal
+description: Propose a new result, ablation, or benchmark with provenance.
+title: "[Result]: "
+labels: [research]
+body:
+  - type: input
+    id: manifest
+    attributes:
+      label: Split-manifest SHA-256
+    validations:
+      required: true
+  - type: input
+    id: commit
+    attributes:
+      label: Code commit hash
+    validations:
+      required: true
+  - type: textarea
+    id: protocol
+    attributes:
+      label: Protocol and configuration
+      description: Include seeds, hardware, checkpoint selection, calibration, and quantization scope.
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Machine-readable evidence
+      description: Link or attach report JSON without private data.
+    validations:
+      required: true
+  - type: checkboxes
+    id: claims
+    attributes:
+      label: Claim boundaries
+      options:
+        - label: I have not described fake bottleneck quantization as a packed whole-model export.
+          required: true
+        - label: I have reported test support and uncertainty.
+          required: true
+        - label: I have not included sensitive or restricted data.
+          required: true

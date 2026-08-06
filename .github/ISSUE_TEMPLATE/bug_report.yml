@@ -1,0 +1,29 @@
+name: Bug report
+description: Report reproducible code behavior that differs from the documented contract.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Do not include patient data, private paths, credentials, or restricted checkpoints."
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: What happened and what did you expect?
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Minimal reproduction
+      description: Include configuration, seed, and synthetic or de-identified inputs.
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Paste the output of `python -m lowbit_skin_fusion --environment`.
+    validations:
+      required: true

@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this research software, please cite the versioned repository release."
+title: "Precision Stress Testing of Image–Age Fusion Bottlenecks for Skin Disease Classification"
+type: software
+authors:
+  - family-names: "Hasan"
+    given-names: "Mahamudul"
+    affiliation: "Department of Statistics, Begum Rokeya University, Rangpur, Bangladesh"
+  - family-names: "Hossen"
+    given-names: "Md. Bipul"
+    affiliation: "Department of Statistics, Begum Rokeya University, Rangpur, Bangladesh"
+version: 0.2.0
+date-released: 2026-08-06
+license: MIT
+keywords:
+  - quantization
+  - multimodal learning
+  - medical imaging
+  - patient-grouped evaluation
+  - class imbalance
+  - reproducible research
+abstract: >-
+  Research software for reliability-focused precision stress testing of a
+  patient-isolated image-age fusion bottleneck under FP32, FP16, INT8-like,
+  naive three-bit, and transform-residual three-bit-style conditions.

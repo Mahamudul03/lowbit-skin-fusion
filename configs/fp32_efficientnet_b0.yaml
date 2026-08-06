@@ -1,0 +1,22 @@
+name: fp32_efficientnet_b0_seed101
+seed: 101
+model:
+  backbone: efficientnet_b0
+  precision: fp32
+  quantizer: identity
+  pretrained: true
+  metadata_dim: 1
+  bottleneck_dim: 256
+  num_classes: 6
+  dropout: 0.5
+training:
+  batch_size: 16
+  epochs: 20
+  learning_rate: 0.0003
+  weight_decay: 0.01
+loss:
+  tau: 1.0
+  gamma: 2.0
+evaluation:
+  bootstrap_resamples: 2000
+  confidence: 0.95
