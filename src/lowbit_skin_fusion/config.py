@@ -24,7 +24,7 @@ class ExperimentConfig:
     weight_decay: float
 
     @classmethod
-    def from_mapping(cls, values: dict[str, Any]) -> "ExperimentConfig":
+    def from_mapping(cls, values: dict[str, Any]) -> ExperimentConfig:
         return cls(
             name=str(values["name"]),
             seed=int(values["seed"]),
