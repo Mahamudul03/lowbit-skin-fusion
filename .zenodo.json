@@ -1,0 +1,26 @@
+{
+  "title": "Precision Stress Testing of Image–Age Fusion Bottlenecks for Skin Disease Classification",
+  "description": "Research software, audited evidence, and dual-audience portfolio documentation for reliability-focused low-precision image-age fusion experiments.",
+  "creators": [
+    {
+      "name": "Hasan, Mahamudul",
+      "affiliation": "Department of Statistics, Begum Rokeya University, Rangpur, Bangladesh"
+    },
+    {
+      "name": "Hossen, Md. Bipul",
+      "affiliation": "Department of Statistics, Begum Rokeya University, Rangpur, Bangladesh"
+    }
+  ],
+  "license": "MIT",
+  "upload_type": "software",
+  "keywords": [
+    "quantization",
+    "multimodal learning",
+    "medical imaging",
+    "patient-level split",
+    "class imbalance",
+    "reproducible research",
+    "PyTorch"
+  ],
+  "access_right": "open"
+}

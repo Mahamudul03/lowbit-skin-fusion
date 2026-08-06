@@ -1,0 +1,5 @@
+source_notebook,source_cell,result_label,accuracy_pct,macro_f1,auc_ovr_macro,status,reason
+3-Bit TurboQ Link Quantization.ipynb,12,EfficientNet-B0 3-bit comparison,95.05,0.9189,0.9958,invalid_as_held_out,"The cell sets df_test = df_clean.copy(), evaluating the full cleaned cohort."
+3-Bit TurboQ Link Quantization.ipynb,12,MobileNetV3-Large 3-bit comparison,95.23,0.9224,0.9948,invalid_as_held_out,"The cell sets df_test = df_clean.copy(), evaluating the full cleaned cohort."
+Comparative Benchmark & Trade-off Analysis.ipynb,0,Unified 17-checkpoint benchmark,,, ,unverified,"Invokes an unsupplied evaluate_all_models.py and conflicts materially with phase-specific outputs."
+Comparative Benchmark & Trade-off Analysis.ipynb,1,Hard-coded publication plotting table,,, ,presentation_only,"Hard-coded values differ from the evaluator output in the preceding cell and lack provenance."

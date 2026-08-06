@@ -1,0 +1,58 @@
+{
+  "validation_date": "2026-08-06",
+  "release": "0.1.0",
+  "environment": {
+    "python": "3.13.5",
+    "torch": "2.10.0+cpu",
+    "platform": "Linux x86_64",
+    "cuda_available": false
+  },
+  "checks": {
+    "pytest": {
+      "status": "passed",
+      "tests": 12
+    },
+    "repository_audit": {
+      "status": "passed_non_strict",
+      "remaining_manual_placeholders": [
+        "README.md repository URL",
+        "pyproject.toml repository URL and author",
+        "docs/DATA_CARD.md dataset source, license, and citation"
+      ]
+    },
+    "notebook_hygiene": {
+      "status": "passed",
+      "notebooks": 5,
+      "outputs_removed": true,
+      "execution_counts_removed": true,
+      "absolute_windows_paths_removed": true
+    },
+    "python_compileall": {
+      "status": "passed"
+    },
+    "metadata_parsing": {
+      "status": "passed",
+      "formats": ["YAML", "CFF", "JSON"]
+    },
+    "quantizer_smoke": {
+      "status": "passed",
+      "cosine_similarity": 0.9488551020622253,
+      "normalized_mse": 0.09998124837875366,
+      "norm_ratio": 0.946133017539978,
+      "gradient_is_finite": true
+    },
+    "model_forward_smoke": {
+      "status": "passed",
+      "backbone": "efficientnet_b0",
+      "quantizer": "turboq3",
+      "logits_shape": [2, 6],
+      "representation_shape": [2, 256]
+    },
+    "ruff": {
+      "status": "not_run",
+      "reason": "Ruff was not installed and package retrieval was unavailable in the offline validation environment. CI is configured to run Ruff."
+    }
+  },
+  "independent_experiment_rerun": false,
+  "reason_not_rerun": "The dataset and model checkpoints were not supplied. Historical values were audited from notebook outputs instead."
+}

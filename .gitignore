@@ -1,0 +1,53 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+*.egg-info/
+build/
+dist/
+
+# Environments and editors
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# Research data and local manifests
+data/*
+!data/README.md
+!data/.gitkeep
+*.csv.local
+
+# Generated artifacts and checkpoints
+artifacts/checkpoints/*
+!artifacts/checkpoints/.gitkeep
+artifacts/reports/*
+!artifacts/reports/.gitkeep
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.engine
+
+# Experiment tracking
+wandb/
+mlruns/
+runs/
+lightning_logs/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Sensitive/private source archive
+notebooks/source_private/
