@@ -5,6 +5,7 @@ from __future__ import annotations
 import os
 import platform
 import random
+from contextlib import suppress
 from typing import Any
 
 import numpy as np
@@ -20,10 +21,8 @@ def seed_everything(seed: int, *, deterministic: bool = True) -> None:
     if deterministic:
         torch.backends.cudnn.deterministic = True
         torch.backends.cudnn.benchmark = False
-        try:
+        with suppress(AttributeError):
             torch.use_deterministic_algorithms(True, warn_only=True)
-        except AttributeError:  # pragma: no cover - older torch fallback
-            pass
     os.environ["PYTHONHASHSEED"] = str(seed)
 
 
